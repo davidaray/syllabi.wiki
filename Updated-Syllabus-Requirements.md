@@ -1,0 +1,50 @@
+# Updated syllabus requirements, 8-11-2023
+
+## Basics
+* The course outline (dates/topics/assignments);
+* The expected learning outcomes from the course;
+* The methods of assessing those outcomes (i.e. the assignments/exams etc); and
+* The criteria for grade determination (points/assignment and grade scale).
+ 
+## Department recommended information
+* Detailed grade calculation information "detailed grading scheme clearly outlined. How many points, for what, due by when".
+ 
+## University required and recommended statements 
+### TLPDC-preferred method
+
+**While you may include each statement verbatim in your syllabi, the preferred method put forward by TLPDC is to simply provide links to the university required statements. This will prevent the need to update individual syllabi as the language is revised over time.**
+
+Please use the following links for your syllabus or to find the statements to add to your syllabi.
+
+* Link to required statements: [https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php](https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php%20) 
+
+* Link to recommended statements: https://www.depts.ttu.edu/tlpdc/RecommendedSyllabusStatements.php
+
+* Link to AI Statement (choose one)
+
+[AI use encouraged](https://www.depts.ttu.edu/tlpdc/AIisEncouragedUpdated.pdf)
+
+[AI use allowed with disclosure and citation](https://www.depts.ttu.edu/tlpdc/AIisAllowedwithDisclosureUpdated.pdf)
+
+[AI use allowed for specific assignments](https://www.depts.ttu.edu/tlpdc/AIonSpecificAssignmentsUpdated.pdf)
+
+[AI use prohibited](https://www.depts.ttu.edu/tlpdc/AIProhibitedUpdated.pdf)
+
+### Blackboard alternative
+
+If you use Blackboard, this can done in addition to or in place of including the links directly on your syllabus. 
+
+Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, and Student Absences for Observance of Religious Holy Days may be found on Blackboard."
+
+You should then create an appropriate section on Blackboard and include those links in that section. An example is:
+
+![image](https://github.com/davidaray/syllabi/assets/12877334/1c972135-4992-465f-ab9c-898ebd29749a)
+
+### All text alternative
+
+Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended statements verbatim on your syllabus. Use the links above to copy and paste the necessary text.
+
+## All syllabi must be in a form that is suitable for upload to Faculty Success, a pdf. 
+
+## Recent but important changes. 
+
