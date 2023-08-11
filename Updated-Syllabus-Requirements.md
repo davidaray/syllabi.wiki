@@ -22,15 +22,15 @@ Please use the following links for your syllabus or to find the statements to ad
 
 * Link to AI Statement (choose one)
 
-[AI use encouraged](https://www.depts.ttu.edu/tlpdc/AIisEncouragedUpdated.pdf)
+* * [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AIisEncouragedUpdated.pdf)
 
-[AI use allowed with disclosure and citation](https://www.depts.ttu.edu/tlpdc/AIisAllowedwithDisclosureUpdated.pdf)
+* * [AI use allowed with disclosure and citation](https://www.depts.ttu.edu/tlpdc/AIisAllowedwithDisclosureUpdated.pdf)
 
-[AI use allowed for specific assignments](https://www.depts.ttu.edu/tlpdc/AIonSpecificAssignmentsUpdated.pdf)
+* * [AI use allowed for specific assignments](https://www.depts.ttu.edu/tlpdc/AIonSpecificAssignmentsUpdated.pdf)
 
-[AI use prohibited](https://www.depts.ttu.edu/tlpdc/AIProhibitedUpdated.pdf)
+* * [AI use prohibited](https://www.depts.ttu.edu/tlpdc/AIProhibitedUpdated.pdf)
 
-### Blackboard alternative
+### Blackboard alternative method
 
 If you use Blackboard, this can done in addition to or in place of including the links directly on your syllabus. 
 
@@ -40,7 +40,7 @@ You should then create an appropriate section on Blackboard and include those li
 
 ![image](https://github.com/davidaray/syllabi/assets/12877334/1c972135-4992-465f-ab9c-898ebd29749a)
 
-### All text alternative
+### All text alternative method
 
 Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended statements verbatim on your syllabus. Use the links above to copy and paste the necessary text.
 
