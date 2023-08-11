@@ -24,7 +24,7 @@
 
 Please use the following links for your syllabus or to find the statements to add to your syllabi.
 
-* Link to required statements: [https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php](https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php%20) 
+* Link to required statements: [[https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php](https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php%20) ](https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php)
 
 * Link to recommended statements: https://www.depts.ttu.edu/tlpdc/RecommendedSyllabusStatements.php
 
