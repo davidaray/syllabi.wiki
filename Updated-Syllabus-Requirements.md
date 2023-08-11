@@ -34,7 +34,7 @@ Please use the following links for your syllabus or to find the statements to ad
 
 If you use Blackboard, this can done in addition to or in place of including the links directly on your syllabus. 
 
-Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, and Student Absences for Observance of Religious Holy Days may be found on Blackboard."
+Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, and other policies may be found on Blackboard."
 
 You should then create an appropriate section on Blackboard and include those links in that section. An example is:
 
