@@ -12,9 +12,10 @@
 * For classes with labs, clarify what proportion of the total grade will come from that lab.
 * Contact information for TAs or lab coordinators.
 
-### Department chais suggested information
+### Department chair suggested information
 * Detailed grade calculation information "detailed grading scheme clearly outlined. How many points, for what, due by when".
 * Consider adding a statement about criteria for incomplete (I) grades. The OP is not explicit, allowing instructors to set this standard.
+* Please double-check the academic calendar for holidays, dead days, etc. 
  
 ## University required and recommended statements 
 ### TLPDC-preferred method
@@ -59,4 +60,4 @@ Due to the passage of SB17, statements on LGBTQ+ are no longer university sancti
 
 ## Suggestions from the chair
 
-Please double check the academic calendar for holidays, dead days, etc. 
+
