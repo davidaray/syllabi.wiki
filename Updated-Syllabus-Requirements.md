@@ -3,11 +3,18 @@
 ## Basics
 * The course outline (dates/topics/assignments);
 * The expected learning outcomes from the course;
-* The methods of assessing those outcomes (i.e. the assignments/exams etc); and
+* The methods of assessing those outcomes (i.e. the assignments/exams etc).
 * The criteria for grade determination (points/assignment and grade scale).
- 
-## Department recommended information
+* Explicit statements about class policy with regard to late/missed assignments, excused absences, etc.
+* Information on faculty contact and office hours.
+
+### For classes with labs
+* For classes with labs, clarify what proportion of the total grade will come from that lab.
+* Contact information for TAs or lab coordinators.
+
+### Department chais suggested information
 * Detailed grade calculation information "detailed grading scheme clearly outlined. How many points, for what, due by when".
+* Consider adding a statement about criteria for incomplete (I) grades. The OP is not explicit, allowing instructors to set this standard.
  
 ## University required and recommended statements 
 ### TLPDC-preferred method
@@ -49,3 +56,7 @@ Of course, you may also do things the tried-and-true way of simply including all
 ## Recent but important changes. 
 
 Due to the passage of SB17, statements on LGBTQ+ are no longer university sanctioned. This may change as the university (and everyone else) figures out how to deal with these changes. For now, **faculty can include a statement supporting LGBTQ+ if they phrase them in the first person and express their views as their own. But faculty should be aware that syllabi are searchable by the public and they may be exposing themselves to legal risks.** If anyone does decide to include a statement, the relevant office that used to exist no longer exists. Instead, any reference should be to the Campus Office for Access and Engagement. 
+
+## Suggestions from the chair
+
+Please double check the academic calendar for holidays, dead days, etc. 
