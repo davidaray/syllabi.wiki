@@ -28,7 +28,7 @@ Please use the following links for your syllabus or to find the statements to ad
 
 * Link to recommended statements: https://www.depts.ttu.edu/tlpdc/RecommendedSyllabusStatements.php
 
-* Link to AI Statement (choose one)
+* Link to recommended AI Statements (choose one)
 
 * * [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AIisEncouragedUpdated.pdf)
 
