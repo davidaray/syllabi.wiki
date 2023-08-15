@@ -30,13 +30,13 @@ Please use the following links for your syllabus or to find the statements to ad
 
 * Link to recommended AI Statements (choose one)
 
-* * [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AIisEncouragedUpdated.pdf)
+  * [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AIisEncouragedUpdated.pdf)
 
-* * [AI use allowed with disclosure and citation](https://www.depts.ttu.edu/tlpdc/AIisAllowedwithDisclosureUpdated.pdf)
+  * [AI use allowed with disclosure and citation](https://www.depts.ttu.edu/tlpdc/AIisAllowedwithDisclosureUpdated.pdf)
 
-* * [AI use allowed for specific assignments](https://www.depts.ttu.edu/tlpdc/AIonSpecificAssignmentsUpdated.pdf)
+  * [AI use allowed for specific assignments](https://www.depts.ttu.edu/tlpdc/AIonSpecificAssignmentsUpdated.pdf)
 
-* * [AI use prohibited](https://www.depts.ttu.edu/tlpdc/AIProhibitedUpdated.pdf)
+  * [AI use prohibited](https://www.depts.ttu.edu/tlpdc/AIProhibitedUpdated.pdf)
 
 ### Blackboard alternative method
 
