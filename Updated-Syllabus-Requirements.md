@@ -60,7 +60,7 @@ Of course, you may also do things the tried-and-true way of simply including all
 
 Due to the passage of SB17, statements on LGBTQ+ are no longer university sanctioned. This may change as the university (and everyone else) figures out how to deal with these changes. For now, **faculty can include a statement supporting LGBTQ+ if they phrase them in the first person and express their views as their own. But faculty should be aware that syllabi are searchable by the public and they may be exposing themselves to legal risks.** If anyone does decide to include a statement, the relevant office that used to exist no longer exists. Instead, any reference should be to the Campus Office for Access and Engagement. 
 
-In addition, the university is providing the suggested language at [this link](https://www.depts.ttu.edu/tlpdc/OptionalStatementsofStudentSupport.pdf) as guidance. Do not simply link to this document. It provides options from which you can choose and is not to be shared directly with your students.
+In addition, the university is providing the suggested language at [this link](https://www.depts.ttu.edu/tlpdc/OptionalStatementsofStudentSupport.pdf) as guidance. Do not simply link to this document. It provides options from which you can choose and is not to be shared directly with your students as well as places to personalize your contact information.
 
 
 
