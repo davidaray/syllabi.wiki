@@ -16,6 +16,9 @@
 * Detailed grade calculation information "detailed grading scheme clearly outlined. How many points, for what, due by when".
 * Consider adding a statement about criteria for incomplete (I) grades. The OP is not explicit, allowing instructors to set this standard.
 * Please double-check the academic calendar for holidays, dead days, etc. 
+* Office hours: 
+  * Per [University Policy](https://www.depts.ttu.edu/officialpublications/facultyhb/facultyaffairs_n-p.php#hours) - "Each faculty member is to maintain scheduled office hours as directed by the dean of the college and/or the chair or director of the individual department or school. Schedules should be posted and made available to students."
+  * The suggestion of the chair is as follows: 1 hr/week scheduled (or more at the discretion of the faculty), plus 'as needed/by appointment'.
  
 ## University required and recommended statements 
 ### TLPDC-preferred method
