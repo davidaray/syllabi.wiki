@@ -1,4 +1,5 @@
-# Updated syllabus requirements, 8-11-2023
+# Updated syllabus requirements
+
 
 ## Basics
 * The course outline (dates/topics/assignments);
