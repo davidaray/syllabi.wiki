@@ -26,13 +26,11 @@
 
 **While you may include each statement verbatim in your syllabi, the preferred method put forward by TLPDC is to simply provide links to the university required statements. This will prevent the need to update individual syllabi as the language is revised over time.**
 
-Please use the following links for your syllabus or to find the statements to add to your syllabi.
+Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found on at this link: https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php."
 
-* Link to required statements: https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php
+* If you choose to add additional recommended statements, you can find [appropriate language here](https://www.depts.ttu.edu/tlpdc/RecommendedSyllabusStatements.php) 
 
-* Link to recommended statements: https://www.depts.ttu.edu/tlpdc/RecommendedSyllabusStatements.php
-
-* Link to recommended AI Statements (choose one)
+* If you choose to address AI issues, you can find appropriate language at the links below (choose one):
 
   * [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AIisEncouragedUpdated.pdf)
 
@@ -52,7 +50,7 @@ You should then create an appropriate section on Blackboard and include those li
 
 ![image](https://github.com/davidaray/syllabi/assets/12877334/1c972135-4992-465f-ab9c-898ebd29749a)
 
-### All text alternative method
+### All text alternative method (not recommended due to frequent updates to language and content)
 
 Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended statements verbatim on your syllabus. Use the links above to copy and paste the necessary text.
 
