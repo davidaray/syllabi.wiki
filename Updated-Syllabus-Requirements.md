@@ -56,7 +56,7 @@ Of course, you may also do things the tried-and-true way of simply including all
 
 ## All syllabi must be in a form that is suitable for upload to Faculty Success, a pdf. 
 
-## All syllabi must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 10th day of classes each semester.
+## All syllabi must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester.
 
 ## Recent but important changes. 
 
