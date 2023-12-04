@@ -65,6 +65,6 @@ Due to the passage of SB17, statements on LGBTQ+ are no longer university sancti
 
 In addition, the university is providing the suggested language at [this link](https://www.depts.ttu.edu/tlpdc/OptionalStatementsofStudentSupport.pdf) as guidance. Do not simply link to this document. It provides options from which you can choose and is not to be shared directly with your students as well as places to personalize your contact information.
 
-#### Updated 8-30-2023
+#### Updated 12-4-2023
 
 
