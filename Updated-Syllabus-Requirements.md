@@ -49,7 +49,7 @@ Include the following text on your syllabus - “Texas Tech Policies Concerning 
 
 You should then create an appropriate section on Blackboard and include those links in that section. An example is:
 
-![image](https://github.com/davidaray/syllabi/assets/12877334/1c972135-4992-465f-ab9c-898ebd29749a)
+![image](https://github.com/davidaray/syllabi/assets/12877334/26621273-988f-4ddd-808a-d12c6d8d9d5c)
 
 ### All text alternative method (not recommended due to frequent updates to language and content)
 
