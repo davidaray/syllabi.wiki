@@ -1,7 +1,10 @@
 # Updated syllabus requirements
 
+## All syllabi must be in a form that is suitable for upload to Faculty Success, a pdf. 
 
-## Basics
+## All syllabi must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester.
+
+## Basic requirements
 * The course outline (dates/topics/assignments).
 * Prerequisites (if any)
 * The expected learning outcomes from the course.
@@ -23,7 +26,7 @@
   * The suggestion of the chair is as follows: 1 hr/week scheduled (or more at the discretion of the faculty), plus 'as needed/by appointment'.
  
 ## University required and recommended statements 
-### TLPDC-preferred method
+### TLPDC-preferred method (**Strongly recommended**)
 
 **While you may include each statement verbatim in your syllabi, the preferred method put forward by TLPDC is to simply provide links to the university required statements. This will prevent the need to update individual syllabi as the language is revised over time.**
 
@@ -55,11 +58,7 @@ You should then create an appropriate section on Blackboard and include those li
 
 Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended statements verbatim on your syllabus. Use the links above to copy and paste the necessary text.
 
-## All syllabi must be in a form that is suitable for upload to Faculty Success, a pdf. 
-
-## All syllabi must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester.
-
-## Recent but important changes. 
+## Recent changes regarding Diversity, Equity, and Inclusion (DEI) and LGBTQ+ issues 
 
 Due to the passage of SB17, statements on LGBTQ+ are no longer university sanctioned. This may change as the university (and everyone else) figures out how to deal with these changes. For now, **faculty can include a statement supporting LGBTQ+ if they phrase them in the first person and express their views as their own. But faculty should be aware that syllabi are searchable by the public and they may be exposing themselves to legal risks.** If anyone does decide to include a statement, the relevant office that used to exist no longer exists. Instead, any reference should be to the Campus Office for Access and Engagement. 
 
