@@ -2,6 +2,8 @@
 
 ## All syllabi must be in a form that is suitable for upload to Faculty Success, a pdf. 
 
+## Information contained here is based on the [latest updates](https://www.depts.ttu.edu/provost/curriculum/institutionally-Required-and-Recommended-Language-for-Syllabi.php) from the university. 
+
 ## All syllabi must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester.
 
 ## Basic requirements
@@ -64,6 +66,6 @@ Due to the passage of SB17, statements on LGBTQ+ are no longer university sancti
 
 In addition, the university is providing the suggested language at [this link](https://www.depts.ttu.edu/tlpdc/OptionalStatementsofStudentSupport.pdf) as guidance. Do not simply link to this document. It provides options from which you can choose and is not to be shared directly with your students as well as places to personalize your contact information.
 
-#### Updated 17-5-2024
+#### Updated 7-8-2024
 
 
