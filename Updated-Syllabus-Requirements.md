@@ -34,17 +34,15 @@
 
 Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found on at this link: https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php."
 
-* If you choose to add additional recommended statements, you can find [appropriate language here](https://www.depts.ttu.edu/tlpdc/RecommendedSyllabusStatements.php) 
+* If you choose to add additional recommended statements, you can find [appropriate language here](https://www.depts.ttu.edu/tlpdc/AI-Syllabus-Statements.php) 
 
 * If you choose to address AI issues, you can find appropriate language at the links below (choose one):
 
-  * [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AIisEncouragedUpdated.pdf)
+  * [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Use-is-Encouraged.pdf)
 
-  * [AI use allowed with disclosure and citation](https://www.depts.ttu.edu/tlpdc/AIisAllowedwithDisclosureUpdated.pdf)
+  * [AI use allowed for specific assignments](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Allowed-for-Specific-Assignments.pdf)
 
-  * [AI use allowed for specific assignments](https://www.depts.ttu.edu/tlpdc/AIonSpecificAssignmentsUpdated.pdf)
-
-  * [AI use prohibited](https://www.depts.ttu.edu/tlpdc/AIProhibitedUpdated.pdf)
+  * [AI use prohibited](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Use-is-Prohibited.pdf)
 
 ### Blackboard alternative method
 
