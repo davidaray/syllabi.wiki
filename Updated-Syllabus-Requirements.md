@@ -32,7 +32,7 @@
 
 **While you may include each statement verbatim in your syllabi, the preferred method put forward by TLPDC is to simply provide links to the university required statements. This will prevent the need to update individual syllabi as the language is revised over time.**
 
-Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found on at this link: https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php."
+Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found at this link: https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php."
 
 * If you choose to add additional recommended statements, you can find [appropriate language here](https://www.depts.ttu.edu/tlpdc/RecommendedSyllabusStatements.php)
 
