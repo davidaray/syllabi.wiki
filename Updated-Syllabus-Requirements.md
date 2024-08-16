@@ -4,9 +4,13 @@
 
 ## Information contained here is based on the [latest updates](https://www.depts.ttu.edu/provost/curriculum/institutionally-Required-and-Recommended-Language-for-Syllabi.php) from the university. 
 
-## All syllabi must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester.
+## All syllabi must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester. 
 
-## Basic requirements
+## University guidance is [here](https://www.depts.ttu.edu/tlpdc/Syllabus-Information.php). 
+
+## Departmental Guidance
+
+### Basic requirements
 * The course outline (dates/topics/assignments).
 * Prerequisites (if any)
 * The expected learning outcomes from the course.
@@ -15,11 +19,11 @@
 * Explicit statements about class policy about late/missed assignments, excused absences, etc.
 * Information on faculty contact and office hours.
 
-### For classes with labs
+#### For classes with labs
 * For classes with labs, clarify what proportion of the total grade will come from that lab.
 * Contact information for TAs or lab coordinators.
 
-### Department chair suggested information
+#### Department chair suggested information
 * Detailed grade calculation information "detailed grading scheme clearly outlined. How many points, for what, due by when".
 * Consider adding a statement about criteria for incomplete (I) grades. The OP, [OP34.12](https://www.depts.ttu.edu/opmanual/OP34.12.php), is not explicit, allowing instructors to set this standard.
 * Please double-check the academic calendar for holidays, dead days, etc. 
@@ -27,8 +31,8 @@
   * Per [University Policy](https://www.depts.ttu.edu/officialpublications/facultyhb/facultyaffairs_n-p.php#hours) - "Each faculty member is to maintain scheduled office hours as directed by the dean of the college and/or the chair or director of the individual department or school. Schedules should be posted and made available to students."
   * The suggestion of the chair is as follows: 1 hr/week scheduled (or more at the discretion of the faculty), plus 'as needed/by appointment'.
  
-## University required and recommended statements 
-### TLPDC-preferred method (**Strongly recommended**)
+### University required and recommended statements 
+#### TLPDC-preferred method (**Strongly recommended**)
 
 **While you may include each statement verbatim in your syllabi, the preferred method put forward by TLPDC is to simply provide links to the university required statements. This will prevent the need to update individual syllabi as the language is revised over time.**
 
@@ -44,7 +48,7 @@ Include the following text on your syllabus - “Texas Tech Policies Concerning 
 
   * [AI use prohibited](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Use-is-Prohibited.pdf)
 
-### Blackboard alternative method
+#### Blackboard alternative method
 
 If you use Blackboard, this can done in addition to or in place of including the links directly on your syllabus. 
 
@@ -54,16 +58,16 @@ You should then create an appropriate section on Blackboard and include those li
 
 ![image](https://github.com/davidaray/syllabi/assets/12877334/26621273-988f-4ddd-808a-d12c6d8d9d5c)
 
-### All text alternative method (not recommended due to frequent updates to language and content)
+#### All text alternative method (not recommended due to frequent updates to language and content)
 
 Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended statements verbatim on your syllabus. Use the links above to copy and paste the necessary text.
 
-## Recent changes regarding Diversity, Equity, and Inclusion (DEI) and LGBTQ+ issues 
+### Recent changes regarding Diversity, Equity, and Inclusion (DEI) and LGBTQ+ issues 
 
 Due to the passage of SB17, statements on LGBTQ+ are no longer university sanctioned. This may change as the university (and everyone else) figures out how to deal with these changes. For now, **faculty can include a statement supporting LGBTQ+ if they phrase them in the first person and express their views as their own. But faculty should be aware that syllabi are searchable by the public and they may be exposing themselves to legal risks.** If anyone does decide to include a statement, the relevant office that used to exist no longer exists. Instead, any reference should be to the Campus Office for Access and Engagement. 
 
 In addition, the university is providing the suggested language at [this link](https://www.depts.ttu.edu/tlpdc/OptionalStatementsofStudentSupport.pdf) as guidance. Do not simply link to this document. It provides options from which you can choose and is not to be shared directly with your students as well as places to personalize your contact information.
 
-#### Updated 7-8-2024
+##### Updated 16-8-2024
 
 
