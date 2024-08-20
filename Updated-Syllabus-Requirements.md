@@ -62,6 +62,18 @@ You should then create an appropriate section on Blackboard and include those li
 
 Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended statements verbatim on your syllabus. Use the links above to copy and paste the necessary text.
 
+### Courses involving animal handling 
+
+#### The university requires one or more of the following statements if vertebrates are handled as part of the course. Select what is appropriate for your course.
+
+##### Risk Associated with the Use of Livestock/Horses
+Working with livestock is inherently risky. Animals are capable of injuring people, especially when they are in the fight or flight mode in response to stress or unfamiliar situations. The instructor will work to provide students with the ability to manage horses or livestock with minimal stress, thus decreasing the risk of injury to people and animals. It is imperative that students follow instructions and communicate
+any discomfort with assigned activities. Please see link for additional information https://www.depts.ttu.edu/iacuc/Zoonoses_Guidelines.php
+##### Risk Associated with the Use of Companion Animals
+Working with companion animals can be inherently risky. Dogs and cats are capable of injuring people, especially when they are fearful or in unfamiliar situations. The instructor will work to provide students with the ability to handle dogs and cats with minimal stress, thus decreasing the risk of injury to people and animals. It is imperative that students follow instructions and communicate any discomfort with assigned activities. Please see link for additional information https://www.depts.ttu.edu/iacuc/Zoonoses_Guidelines.php
+##### Risk Associated with the Use of Wildlife
+Working with wildlife is inherently risky. Some wildlife species are capable of injuring people and/or spreading zoonotic diseases. The instructor will work to provide students with the ability to handle wildlife species with minimal stress, thus decreasing the risk of injury to people and animals. It is imperative that students follow instructions and communicate any discomfort with assigned activities. Please see link for additional information https://www.depts.ttu.edu/iacuc/Zoonoses_Guidelines.php
+
 ### Recent changes regarding Diversity, Equity, and Inclusion (DEI) and LGBTQ+ issues 
 
 Due to the passage of SB17, statements on LGBTQ+ are no longer university sanctioned. This may change as the university (and everyone else) figures out how to deal with these changes. For now, **faculty can include a statement supporting LGBTQ+ if they phrase them in the first person and express their views as their own. But faculty should be aware that syllabi are searchable by the public and they may be exposing themselves to legal risks.** If anyone does decide to include a statement, the relevant office that used to exist no longer exists. Instead, any reference should be to the Campus Office for Access and Engagement. 
