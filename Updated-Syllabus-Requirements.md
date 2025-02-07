@@ -31,6 +31,9 @@
   * Per [University Policy](https://www.depts.ttu.edu/officialpublications/facultyhb/facultyaffairs_n-p.php#hours) - "Each faculty member is to maintain scheduled office hours as directed by the dean of the college and/or the chair or director of the individual department or school. Schedules should be posted and made available to students."
   * The suggestion of the chair is as follows: 1 hr/week scheduled (or more at the discretion of the faculty), plus 'as needed/by appointment'.
  
+#### Requirement for tandem courses
+If you're teaching a piggyback course that has a lecture that's attended by both undergraduate and graduate students, you're required to have a 30% differential in grading between the graduate and undergraduate sections. This usually means additional course requirements for the graduate students above and beyond what is required for the undergraduates. Those additional assignments should total at least a 30% difference in the grade calculation. This should be reflected in the syllabi for the two sections. 
+
 ### University required and recommended statements 
 #### TLPDC-preferred method (**Strongly recommended**)
 
