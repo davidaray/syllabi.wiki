@@ -16,7 +16,7 @@
 * The expected learning outcomes from the course.
 * The methods of assessing those outcomes (i.e. the assignments/exams etc).
 * The criteria for grade determination (points/assignment and grade scale).
-* Explicit statements about class policy about late/missed assignments, excused absences, etc.
+* Explicit statements regarding class policy on late/missed assignments, excused absences, etc.
 * Information on faculty contact and office hours.
 
 #### For classes with labs
