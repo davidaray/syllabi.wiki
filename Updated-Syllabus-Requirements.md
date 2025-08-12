@@ -45,11 +45,19 @@ Include the following text on your syllabus - “Texas Tech Policies Concerning 
 
 * If you choose to address [AI issues](https://www.depts.ttu.edu/tlpdc/AI-Syllabus-Statements.php), you can find appropriate language at the links below (choose one):
 
-* [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Use-is-Encouraged.pdf)
+  * [AI use encouraged and allowed](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-encourged-allowed.php)
 
-  * [AI use allowed for specific assignments](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Allowed-for-Specific-Assignments.pdf)
+  * [AI use allowed for specific assignments](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-allowed-specific-assignments.php)
 
   * [AI use prohibited](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Use-is-Prohibited.pdf)
+
+  * [AI use permitted for assistance](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-permitted-assistance-not-authorship.php)
+
+  * [AI use permitted for planning](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-permitted-planning-purposes.php)
+
+  * [AI use on tests](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-tests-quizzes-exams.php)
+
+  * [Instructor use of AI](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-instructor-generative-ai.php)
 
 #### Canvas alternative method
 
@@ -59,7 +67,7 @@ Include the following text on your syllabus - “Texas Tech Policies Concerning 
 
 You should then edit the syllabus page as appropriate section on Canvas and include those links in that section. An example is:
 
-![image](https://github.com/davidaray/syllabi/assets/12877334/26621273-988f-4ddd-808a-d12c6d8d9d5c)
+![image](<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/40680e5c-67e2-4e12-ad96-e9a4f729dbae" />)
 
 #### All text alternative method (not recommended due to frequent updates to language and content)
 
