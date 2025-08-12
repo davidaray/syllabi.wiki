@@ -67,7 +67,7 @@ Include the following text on your syllabus - “Texas Tech Policies Concerning 
 
 You should then edit the syllabus page as appropriate section on Canvas and include those links in that section. An example is:
 
-![image](<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/40680e5c-67e2-4e12-ad96-e9a4f729dbae" />)
+<img width="1100" height="600" alt="image" src="https://github.com/user-attachments/assets/55572215-02f9-4fef-8e1f-2c893d5b3ee5" />
 
 #### All text alternative method (not recommended due to frequent updates to language and content)
 
