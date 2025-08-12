@@ -37,7 +37,7 @@ If you're teaching a piggyback course that has a lecture attended by both underg
 ### University required and recommended statements 
 #### TLPDC-preferred method (**Strongly recommended**)
 
-**While you may include each statement verbatim in your syllabi, the preferred method put forward by TLPDC is to simply provide links to the university required statements. This will prevent the need to update individual syllabi as the language is revised over time.**
+**While you may include each statement verbatim in your syllabi, the preferred method is to simply provide links to the university required statements. This will prevent the need to update individual syllabi as the language is revised over time.**
 
 Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found at this link: https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php."
 
@@ -45,19 +45,19 @@ Include the following text on your syllabus - “Texas Tech Policies Concerning 
 
 * If you choose to address [AI issues](https://www.depts.ttu.edu/tlpdc/AI-Syllabus-Statements.php), you can find appropriate language at the links below (choose one):
 
-  * [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Use-is-Encouraged.pdf)
+* [AI use encouraged](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Use-is-Encouraged.pdf)
 
   * [AI use allowed for specific assignments](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Allowed-for-Specific-Assignments.pdf)
 
   * [AI use prohibited](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Use-is-Prohibited.pdf)
 
-#### Blackboard alternative method
+#### Canvas alternative method
 
-If you use Blackboard, this can done in addition to or in place of including the links directly on your syllabus. 
+If you use Canvas, your course already has a "Syllabus" link that can be edited to include all of the required information. This does NOT replace having a document that can be uploaded to Faculty Success. However it DOES have a spot where all of the required and optional syllabus statements can be found. Feel free to direct your students to these links in your syllabus document.  
 
-Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found on Blackboard."
+Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found on Canvas under the 'Syllabus' link for this course."
 
-You should then create an appropriate section on Blackboard and include those links in that section. An example is:
+You should then edit the syllabus page as appropriate section on Canvas and include those links in that section. An example is:
 
 ![image](https://github.com/davidaray/syllabi/assets/12877334/26621273-988f-4ddd-808a-d12c6d8d9d5c)
 
@@ -83,6 +83,6 @@ Due to the passage of SB17, statements on LGBTQ+ are no longer university sancti
 
 In addition, the university is providing the suggested language at [this link](https://www.depts.ttu.edu/tlpdc/OptionalStatementsofStudentSupport.pdf) as guidance. Do not simply link to this document. It provides options from which you can choose and is not to be shared directly with your students as well as places to personalize your contact information.
 
-##### Updated 28-2-2025
+##### Updated 12-8-2025
 
 
