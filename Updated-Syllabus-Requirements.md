@@ -2,11 +2,9 @@
 
 ## All syllabi must be in a form that is suitable for upload to Faculty Success, a pdf. 
 
-## Information contained here is based on the [latest updates](https://www.depts.ttu.edu/provost/curriculum/institutionally-Required-and-Recommended-Language-for-Syllabi.php) from the university. 
+## Information contained here is based on the [latest updates](https://www.depts.ttu.edu/tlpdc/Syllabus-Information.php) from the university. 
 
 ## All syllabi must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester. This is a requirement per [HB2504](https://capitol.texas.gov/tlodocs/81R/billtext/html/HB02504F.HTM).
-
-## University guidance is [here](https://www.depts.ttu.edu/tlpdc/Syllabus-Information.php). 
 
 ## Departmental Guidance
 
