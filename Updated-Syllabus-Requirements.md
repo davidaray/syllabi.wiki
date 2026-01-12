@@ -29,8 +29,11 @@
   * Per [University Policy](https://www.depts.ttu.edu/officialpublications/facultyhb/facultyaffairs_n-p.php#hours) - "Each faculty member is to maintain scheduled office hours as directed by the dean of the college and/or the chair or director of the individual department or school. Schedules should be posted and made available to students."
   * The suggestion of the chair is as follows: 1 hr/week scheduled (or more at the discretion of the faculty), plus 'as needed/by appointment'.
  
-#### Requirement for tandem courses
+#### Requirement for tandem courses at the 4000/5000 level
 If you're teaching a piggyback course that has a lecture attended by both undergraduate and graduate students, you're required to have "substantially increased rigor" for the graduate section. The administration has intepreted this as a 30% differential in grading between the graduate and undergraduate sections. This usually means additional course requirements for the graduate students above and beyond what is required for the undergraduates. Those additional assignments should total at least a 30% difference in the grade calculation. This should be reflected in the syllabi for the two sections. This will also be required if the course is to be approved by ASCAP (Arts and Sciences Committee for Academic Programs), aka if it ever wants to be an officially listed course.
+
+#### Requirement for leveling courses at the 3000/5000/6000 level
+If you require graduate students to attend a 3000 level class as a way to get them up to speed or resolve a percieved deficiency in their educational foundation, you may set up a graduate course at the 5000 or 6000 level and have the students attend the undergraduate lecture. However, this must be accompanied by a separate class meeting of at least one hour per week and assessment methods that are specific to the graduate students. Assessment should be appropriate to the rigors of graduate level work (synthesis, analysis, evaluation, creation, etc.).
 
 ### University required and recommended statements 
 #### TLPDC-preferred method (**Strongly recommended**)
