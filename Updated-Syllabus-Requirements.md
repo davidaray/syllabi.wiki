@@ -43,13 +43,9 @@ Three methods are available to share university syllabus statements. Choose at l
 
 Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found at this link: https://www.depts.ttu.edu/tlpdc/required-syllabus-statements.php."
 
-If you choose to add additional recommended statements, you can find [appropriate language here](https://www.depts.ttu.edu/tlpdc/recommended-syllabus-statements.php). You do not need to include all of these (or any of them). If you do choose to include any, use the language provided at the link. 
+Recommended statements on academic misconduct, classroom civility, discrimination/harassment/sexual violence, Radier Relief-Advocaly and Resource Center, recovery services, studente health services, risk associated with companion animals/livestock/horses/wildlife, and the use of recording devices.  If you choose to add additional recommended statements, you can find [appropriate language here](https://www.depts.ttu.edu/tlpdc/recommended-syllabus-statements.php). You do not need to include all of these (or any of them). If you do choose to include any, find the appropriate link on that page and include it in your syllabus. 
 
-[It is strongly recommended that faculty have a statement on AI use](https://www.depts.ttu.edu/tlpdc/ai-syllabus-statements.php). Faculty have the discretion to permit, partially permit, or prohibit the use of generative AI in their courses. Faculty are responsible for communicating how AI may foster the achievement of course learning outcomes or inhibit the achievement of those outcomes in their courses.
-
-[This page](https://www.depts.ttu.edu/tlpdc/ai-syllabus-statements.php) includes information on the definition of AI and general policies, academic integrity related to AI, faculty AI usage disclosure statements, AI note-taking, AI use llevels, and recommended syllabus statements on AI usage.
-
-If you choose to include an AI use policy, expectations should clarify what uses are permitted or prohibited, what documentation, citation, or disclosure is required, and how these boundaries support student learning. 
+It is strongly recommended that faculty have a statement on AI use. Faculty have the discretion to permit, partially permit, or prohibit the use of generative AI in their courses. Faculty are responsible for communicating how AI may foster the achievement of course learning outcomes or inhibit the achievement of those outcomes in their courses. [This page](https://www.depts.ttu.edu/tlpdc/ai-syllabus-statements.php) includes information on the definition of AI and general policies, academic integrity related to AI, faculty AI usage disclosure statements, AI note-taking, AI use llevels, and recommended syllabus statements on AI usage. If you choose to include an AI use policy, expectations should clarify what uses are permitted or prohibited, what documentation, citation, or disclosure is required, and how these boundaries support student learning. 
 
 #### 2. RaiderCanvas integration
 
@@ -59,27 +55,19 @@ Include the following text on your syllabus - “Texas Tech Policies Concerning 
 
 You should then edit the syllabus page as appropriate section on Canvas and include those links in that section. 
 
+Do the same for Recommended statements and AI statements as needed.
+
 #### 3. All text alternative method (not recommended due to frequent updates to language and content)
 
-Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended statements verbatim on your syllabus. Use the links above to copy and paste the necessary text. **If you choose this method, you run the risk of having out of date information if the statements are updated.**
+Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended and/or statements verbatim on your syllabus. Use the links above to copy and paste the necessary text. **If you choose this method, you run the risk of having out-of-date information if the statements are updated.**
 
 ### Courses involving animal handling 
 
-#### The university requires one or more of the following statements if vertebrates are handled as part of the course. Select what is appropriate for your course.
-
-##### Risk Associated with the Use of Livestock/Horses
-Working with livestock is inherently risky. Animals are capable of injuring people, especially when they are in the fight or flight mode in response to stress or unfamiliar situations. The instructor will work to provide students with the ability to manage horses or livestock with minimal stress, thus decreasing the risk of injury to people and animals. It is imperative that students follow instructions and communicate
-any discomfort with assigned activities. Please see link for additional information https://www.depts.ttu.edu/iacuc/Zoonoses_Guidelines.php
-##### Risk Associated with the Use of Companion Animals
-Working with companion animals can be inherently risky. Dogs and cats are capable of injuring people, especially when they are fearful or in unfamiliar situations. The instructor will work to provide students with the ability to handle dogs and cats with minimal stress, thus decreasing the risk of injury to people and animals. It is imperative that students follow instructions and communicate any discomfort with assigned activities. Please see link for additional information https://www.depts.ttu.edu/iacuc/Zoonoses_Guidelines.php
-##### Risk Associated with the Use of Wildlife
-Working with wildlife is inherently risky. Some wildlife species are capable of injuring people and/or spreading zoonotic diseases. The instructor will work to provide students with the ability to handle wildlife species with minimal stress, thus decreasing the risk of injury to people and animals. It is imperative that students follow instructions and communicate any discomfort with assigned activities. Please see link for additional information https://www.depts.ttu.edu/iacuc/Zoonoses_Guidelines.php
+#### The university requires one or more of the recommended statements if vertebrates are handled as part of the course. [Select what is appropriate for your course from the recommended choices](https://www.depts.ttu.edu/tlpdc/recommended-syllabus-statements.php).
 
 ### Recent changes regarding Diversity, Equity, and Inclusion (DEI) and LGBTQ+ issues 
 
 Due to the passage of SB17, statements on LGBTQ+ are no longer university sanctioned. This may change as the university (and everyone else) figures out how to deal with these changes. For now, **faculty can include a statement supporting LGBTQ+ if they phrase them in the first person and express their views as their own. But faculty should be aware that syllabi are searchable by the public and they may be exposing themselves to legal risks.** If anyone does decide to include a statement, the relevant office that used to exist no longer exists. Instead, any reference should be to the Campus Office for Access and Engagement. 
-
-In addition, the university is providing the suggested language at [this link](https://www.depts.ttu.edu/tlpdc/OptionalStatementsofStudentSupport.pdf) as guidance. Do not simply link to this document. It provides options from which you can choose and is not to be shared directly with your students as well as places to personalize your contact information.
 
 ##### Updated 8-11-2026
 
