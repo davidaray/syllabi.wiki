@@ -36,43 +36,32 @@ If you're teaching a piggyback course that has a lecture attended by both underg
 If you require graduate students to attend a 3000 level class as a way to get them up to speed or resolve a percieved deficiency in their educational foundation, you may set up a graduate course at the 5000 or 6000 level and have the students attend the undergraduate lecture. However, this must be accompanied by a separate class meeting of at least one hour per week and assessment methods that are specific to the graduate students. Assessment should be appropriate to the rigors of graduate level work (synthesis, analysis, evaluation, creation, etc.).
 
 ### University required and recommended statements 
-#### TLPDC-preferred method (**Strongly recommended**)
+Three methods are available to share university syllabus statements. Choose at least onw. 
+#### 1. TLPDC-preferred method (**Strongly recommended**)
 
 **While you may include each statement verbatim in your syllabi, the preferred method is to simply provide links to the university required statements. This will prevent the need to update individual syllabi as the language is revised over time.**
 
-Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found at this link: https://www.depts.ttu.edu/tlpdc/RequiredSyllabusStatements.php."
+Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found at this link: https://www.depts.ttu.edu/tlpdc/required-syllabus-statements.php."
 
-* If you choose to add additional recommended statements, you can find [appropriate language here](https://www.depts.ttu.edu/tlpdc/RecommendedSyllabusStatements.php)
+If you choose to add additional recommended statements, you can find [appropriate language here](https://www.depts.ttu.edu/tlpdc/recommended-syllabus-statements.php). You do not need to include all of these (or any of them). If you do choose to include any, use the language provided at the link. 
 
-* If you choose to address [AI issues](https://www.depts.ttu.edu/tlpdc/AI-Syllabus-Statements.php), you can find appropriate language at the links below (choose one):
+[It is strongly recommended that faculty have a statement on AI use](https://www.depts.ttu.edu/tlpdc/ai-syllabus-statements.php). Faculty have the discretion to permit, partially permit, or prohibit the use of generative AI in their courses. Faculty are responsible for communicating how AI may foster the achievement of course learning outcomes or inhibit the achievement of those outcomes in their courses.
 
-  * [AI use encouraged and allowed](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-encourged-allowed.php)
+[This page](https://www.depts.ttu.edu/tlpdc/ai-syllabus-statements.php) includes information on the definition of AI and general policies, academic integrity related to AI, faculty AI usage disclosure statements, AI note-taking, AI use llevels, and recommended syllabus statements on AI usage.
 
-  * [AI use allowed for specific assignments](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-allowed-specific-assignments.php)
+If you choose to include an AI use policy, expectations should clarify what uses are permitted or prohibited, what documentation, citation, or disclosure is required, and how these boundaries support student learning. 
 
-  * [AI use prohibited](https://www.depts.ttu.edu/tlpdc/AI_Resources/AI-Use-is-Prohibited.pdf)
-
-  * [AI use permitted for assistance](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-permitted-assistance-not-authorship.php)
-
-  * [AI use permitted for planning](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-permitted-planning-purposes.php)
-
-  * [AI use on tests](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-tests-quizzes-exams.php)
-
-  * [Instructor use of AI](https://www.depts.ttu.edu/online/canvas/syllabus-statements/ai-instructor-generative-ai.php)
-
-#### Canvas alternative method
+#### 2. RaiderCanvas integration
 
 If you use Canvas, your course already has a "Syllabus" link that can be edited to include all of the required information. This does NOT replace having a document that can be uploaded to Faculty Success. However it DOES have a spot where all of the required and optional syllabus statements can be found. Feel free to direct your students to these links in your syllabus document.  
 
 Include the following text on your syllabus - “Texas Tech Policies Concerning Academic Honesty, Special Accommodations for Students with Disabilities, Student Absences for Observance of Religious Holy Days, Accommodations for Pregnant Students, and other policies may be found on Canvas under the 'Syllabus' link for this course."
 
-You should then edit the syllabus page as appropriate section on Canvas and include those links in that section. An example is:
+You should then edit the syllabus page as appropriate section on Canvas and include those links in that section. 
 
-<img width="1100" height="600" alt="image" src="https://github.com/user-attachments/assets/55572215-02f9-4fef-8e1f-2c893d5b3ee5" />
+#### 3. All text alternative method (not recommended due to frequent updates to language and content)
 
-#### All text alternative method (not recommended due to frequent updates to language and content)
-
-Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended statements verbatim on your syllabus. Use the links above to copy and paste the necessary text.
+Of course, you may also do things the tried-and-true way of simply including all of the required statements and selected recommended statements verbatim on your syllabus. Use the links above to copy and paste the necessary text. **If you choose this method, you run the risk of having out of date information if the statements are updated.**
 
 ### Courses involving animal handling 
 
@@ -92,6 +81,6 @@ Due to the passage of SB17, statements on LGBTQ+ are no longer university sancti
 
 In addition, the university is providing the suggested language at [this link](https://www.depts.ttu.edu/tlpdc/OptionalStatementsofStudentSupport.pdf) as guidance. Do not simply link to this document. It provides options from which you can choose and is not to be shared directly with your students as well as places to personalize your contact information.
 
-##### Updated 1-7-2026
+##### Updated 8-11-2026
 
 
