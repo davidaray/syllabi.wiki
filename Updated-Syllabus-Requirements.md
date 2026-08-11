@@ -67,7 +67,7 @@ Of course, you may also do things the tried-and-true way of simply including all
 
 ### Recent changes regarding Diversity, Equity, and Inclusion (DEI) and LGBTQ+ issues 
 
-Due to the 2023 passage of [SB17]{https://legiscan.com/TX/text/SB17/id/2820276}, statements on LGBTQ+ are no longer university sanctioned. This may change as the university (and everyone else) figures out how to deal with these changes. For now, **faculty can include a statement supporting LGBTQ+ if they phrase them in the first person and express their views as their own. But faculty should be aware that syllabi are searchable by the public and they may be exposing themselves to legal risks.** If anyone does decide to include a statement, the relevant office that used to exist no longer exists. Instead, any reference should be to the Campus Office for Access and Engagement. 
+Due to the 2023 passage of [SB17](https://legiscan.com/TX/text/SB17/id/2820276), statements on LGBTQ+ are no longer university sanctioned. This may change as the university (and everyone else) figures out how to deal with these changes. For now, **faculty can include a statement supporting LGBTQ+ if they phrase them in the first person and express their views as their own. But faculty should be aware that syllabi are searchable by the public and they may be exposing themselves to legal risks.** If anyone does decide to include a statement, the relevant office that used to exist no longer exists. Instead, any reference should be to the Campus Office for Access and Engagement. 
 
 ##### Updated 8-11-2026
 
