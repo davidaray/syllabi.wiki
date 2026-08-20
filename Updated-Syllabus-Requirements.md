@@ -29,7 +29,7 @@
   * Per [University Policy](https://www.depts.ttu.edu/officialpublications/facultyhb/facultyaffairs_n-p.php#hours) - "Each faculty member is to maintain scheduled office hours as directed by the dean of the college and/or the chair or director of the individual department or school. Schedules should be posted and made available to students."
   * The suggestion of the chair is as follows: 1 hr/week scheduled (or more at the discretion of the faculty), plus 'as needed/by appointment'.
  
-#### Requirement for tandem courses at the 4000/5000 level
+#### Requirement for tandem courses at the 4000/5000/6000 level
 If you're teaching a piggyback course that has a lecture attended by both undergraduate and graduate students, you're required to have "substantially increased rigor" for the graduate section. The administration has intepreted this as a 30% differential in grading between the graduate and undergraduate sections. This usually means additional course requirements for the graduate students above and beyond what is required for the undergraduates. Those additional assignments should total at least a 30% difference in the grade calculation. This should be reflected in the syllabi for the two sections. This will also be required if the course is to be approved by ASCAP (Arts and Sciences Committee for Academic Programs), aka if it ever wants to be an officially listed course.
 
 #### Requirement for leveling courses at the 3000/5000/6000 level
@@ -69,6 +69,6 @@ Of course, you may also do things the tried-and-true way of simply including all
 
 Due to the 2023 passage of [SB17](https://legiscan.com/TX/text/SB17/id/2820276), statements on LGBTQ+ are no longer university sanctioned. This may change as the university (and everyone else) figures out how to deal with these changes. For now, **faculty can include a statement supporting LGBTQ+ if they phrase them in the first person and express their views as their own. But faculty should be aware that syllabi are searchable by the public and they may be exposing themselves to legal risks.** If anyone does decide to include a statement, the relevant office that used to exist no longer exists. Instead, any reference should be to the Campus Office for Access and Engagement. 
 
-##### Updated 8-11-2026
+##### Updated 8-20-2026
 
 
