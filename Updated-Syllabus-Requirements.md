@@ -4,7 +4,7 @@
 
 ## Information contained here is based on the [latest updates](https://www.depts.ttu.edu/tlpdc/Syllabus-Information.php) from the university. 
 
-## All undergraduate syllabi most graduate syllabi (not 7000/8000) must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester. This is a requirement per [HB2504](https://capitol.texas.gov/tlodocs/81R/billtext/html/HB02504F.HTM).
+## All undergraduate syllabi (including research, 4100/4300) and most graduate syllabi (not 7000/8000) must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester. This is a requirement per [HB2504](https://capitol.texas.gov/tlodocs/81R/billtext/html/HB02504F.HTM).
 
 ## Departmental Guidance
 
