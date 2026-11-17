@@ -1,8 +1,8 @@
-# Updated syllabus requirements
+# All graduate syllabi are required to use the new Simple Syllabus system in Spring 2027. Starting Fall 2027, ALL syllabi must be created with this system. I am still investigating how this works and will have additional information soon.
 
 ## All syllabi must be in a form that is suitable for upload to Faculty Success, a pdf. 
 
-## Information contained here is based on the [latest updates](https://www.depts.ttu.edu/tlpdc/Syllabus-Information.php) from the university. 
+## Information contained here is based on the [latest updates](https://www.depts.ttu.edu/tlpdc/Syllabus-Information.php) from the university. This will continue to be the case until Fall 2027, when Simple Syllabus will take care of this for us.
 
 ## All undergraduate syllabi (including research, 4100/4300) and most graduate syllabi (not 7000/8000) must be approved by the [Associate Chair](mailto:david.a.ray@ttu.edu) AND uploaded to [Faculty Success](https://www.depts.ttu.edu/opa/dmsr.php) by the 7th day of classes each semester. This is a requirement per [HB2504](https://capitol.texas.gov/tlodocs/81R/billtext/html/HB02504F.HTM).
 
